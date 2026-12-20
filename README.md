@@ -3,8 +3,7 @@
 **CS877 Artificial Intelligence and Machine Learning — Project Deliverable 3**  
 **Author:** Muhammad Irfan Yasin (Reg. No.: 623957)  
 **Program:** MS Electrical Engineering  
-**Affiliation:** School of Electrical Engineering and Computer Science (SEECS), National University of Sciences and Technology (NUST), Islamabad, Pakistan  
-**Email:** mirfan.msee26seecs@seecs.edu.pk  
+**Affiliation:** School of Electrical Engineering and Computer Science (SEECS), National University of Sciences and Technology (NUST), Islamabad, Pakistan   
 **Release Tag:** `d3-final`
 
 ---
