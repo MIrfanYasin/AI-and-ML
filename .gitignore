@@ -1,0 +1,29 @@
+# Datasets (too large for GitHub)
+UCMerced_LandUse/
+WED/
+DIV2K/
+
+# Model checkpoints & weights
+*.pth
+*.pt
+*.ckpt
+
+# Python cache & environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# OS files
+.DS_Store
+Thumbs.db
